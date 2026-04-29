@@ -1,0 +1,10 @@
+[
+  {
+    "identifiant": "admin.system",
+    "mot_de_passe": "$2y$10$rA8LXR3vKlY9L2KzT8XJk.c8u8mFZq7Y4NzQ4x5X3W2V1Q0O9M9J.",
+    "role": "super_administrateur",
+    "nom_complet": "Administrator System",
+    "date_creation": "2026-04-17",
+    "actif": true
+  }
+]
